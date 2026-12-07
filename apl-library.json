@@ -1,0 +1,20 @@
+{
+  "name": "apiverve_coordinatesaresea",
+  "package": "apiverve-coordinatesaresea",
+  "version": "1.0.0",
+  "title": "مكتبة apiverve_coordinatesaresea — مكتبة apiverve_coordinatesaresea للغة APL للغة APL",
+  "description": "مكتبة apiverve_coordinatesaresea للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_coordinatesaresea.",
+  "entry": "apiverve_coordinatesaresea_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apiverve-coordinatesaresea"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apiverve_coordinatesaresea"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_coordinatesaresea"
+}
